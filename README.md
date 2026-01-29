@@ -550,8 +550,8 @@ If you use SAGE in your research, please cite:
 
 ## License
 
-[Your License Here]
+This project is licensed under the [MIT License](LICENSE) - see the [LICENSE](LICENSE) file for details.
 
 ## Contact
 
-For questions or issues, please open an issue on GitHub or contact [your-email@example.com].
+For questions or issues, please open an issue on GitHub.
