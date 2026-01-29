@@ -44,10 +44,6 @@ Trained SAE Model + Sparse Features
 ### Setup
 
 ```bash
-# Clone the repository
-git clone https://github.com/S2yyyy/SAGE.git
-cd SAGE
-
 # Install dependencies
 pip install -r requirements.txt
 ```
@@ -67,7 +63,7 @@ protobuf>=3.20.0
 
 ## Dataset Availability
 
-The SAGE framework relies on high-quality code vulnerability datasets. For the purpose of reproducibility and further research, we provide our processed hidden state features and consolidated datasets via Figshare.
+For the purpose of reproducibility and further research, we provide our processed hidden state features and consolidated datasets via Figshare.
 
 **Access our dataset here:** [SAGE Research Dataset (Private Link for Reviewers)](https://figshare.com/s/39054bdbd847e552dc71)
 
@@ -75,7 +71,7 @@ The SAGE framework relies on high-quality code vulnerability datasets. For the p
 > During the double-blind review process, the link above provides anonymous access to the data. Upon acceptance, this will be replaced by a permanent DOI link.
 
 The dataset package includes:
-- **Processed Hidden States**: Layer-wise extractions from CodeLlama and Qwen models.
+- **Codes**: Selected raw code for BigVul, PrimeVul and PreciseBugs.
 - **Labels**: Binary vulnerability labels (0: Safe, 1: Vulnerable).
 - **Metadata**: Original source function names and CWE mappings (where available).
 
@@ -539,7 +535,6 @@ SAGE/
 - Try different layer selections
 - Increase `--expansion_factor`
 - Adjust hyperparameters (beta, gamma, l0_coef)
-- Use `--use_tversky` for imbalanced datasets
 - Ensure hidden states were extracted correctly
 
 ### Data Loading Errors
@@ -549,18 +544,6 @@ SAGE/
 - Ensure text column is not empty
 - Try setting `--data_format` and `--text_key` explicitly
 
-## Citation
-
-If you use SAGE in your research, please cite:
-
-```bibtex
-@article{sage2024,
-  title={SAGE: Sparse Autoencoder for Code Vulnerability Detection},
-  author={Your Name},
-  journal={arXiv preprint},
-  year={2024}
-}
-```
 
 ## License
 
