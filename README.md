@@ -65,6 +65,20 @@ sentencepiece>=0.1.99
 protobuf>=3.20.0
 ```
 
+## Dataset Availability
+
+The SAGE framework relies on high-quality code vulnerability datasets. For the purpose of reproducibility and further research, we provide our processed hidden state features and consolidated datasets via Figshare.
+
+**Access our dataset here:** [SAGE Research Dataset (Private Link for Reviewers)](https://figshare.com/s/39054bdbd847e552dc71)
+
+> [!IMPORTANT]
+> During the double-blind review process, the link above provides anonymous access to the data. Upon acceptance, this will be replaced by a permanent DOI link.
+
+The dataset package includes:
+- **Processed Hidden States**: Layer-wise extractions from CodeLlama and Qwen models.
+- **Labels**: Binary vulnerability labels (0: Safe, 1: Vulnerable).
+- **Metadata**: Original source function names and CWE mappings (where available).
+
 ## Stage 1: Extract Hidden States
 
 The `scripts/extract_features.py` script extracts hidden states from pre-trained language models.
