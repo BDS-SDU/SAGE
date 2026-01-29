@@ -1,0 +1,16 @@
+{
+  "model_path": "models/CodeLlama-7B",
+  "data_dir": "data/bigvul",
+  "output_dir": "hidden_state/bigvul",
+  "split": "both",
+  "data_format": "csv",
+  "text_key": "processed_func",
+  "extraction_mode": "both",
+  "layer_indices": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31],
+  "batch_size": 4,
+  "max_length": 4096,
+  "max_samples": null,
+  "prompt_template": "Does this code contain any security vulnerabilities? Answer with 'yes' or 'no'.\n\nCode:\n{code}\n\nAnswer:",
+  "checkpoint_interval": 10000,
+  "max_checkpoints": 1
+}
