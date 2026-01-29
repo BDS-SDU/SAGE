@@ -45,7 +45,7 @@ Trained SAE Model + Sparse Features
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/S2yyyy/SAGE.git
 cd SAGE
 
 # Install dependencies
@@ -125,8 +125,6 @@ python scripts/extract_features.py \
 - `--batch_size`: Batch size for processing (default: 4)
 - `--max_length`: Maximum sequence length in tokens (default: 4096)
 - `--max_samples`: Maximum number of samples to process (optional, for debugging)
-- `--checkpoint_interval`: Save checkpoint every N samples (default: 1000)
-- `--max_checkpoints`: Keep only last N checkpoints (default: 2)
 
 #### Distributed Processing
 
@@ -147,7 +145,6 @@ python scripts/extract_features.py \
     --extraction_mode both \
     --batch_size 8 \
     --max_length 4096 \
-    --checkpoint_interval 500
 ```
 
 #### Extract All Layers with 4-bit Quantization
