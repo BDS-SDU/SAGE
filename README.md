@@ -75,7 +75,6 @@ The dataset package includes:
 - **Labels**: Binary vulnerability labels (0: Safe, 1: Vulnerable).
 - **Metadata**: Original source function names and CWE mappings (where available).
 
-**Access our result here:** [SAGE Training Result (Private Link for Reviewers)](https://figshare.com/s/fa7ced472644326f28ba)
 
 ## Stage 1: Extract Hidden States
 
