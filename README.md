@@ -65,10 +65,8 @@ protobuf>=3.20.0
 
 For the purpose of reproducibility and further research, we provide our processed hidden state features and consolidated datasets via Figshare.
 
-**Access our dataset here:** [SAGE Research Dataset (Private Link for Reviewers)](https://figshare.com/s/39054bdbd847e552dc71)
+**Access our dataset here:** [SAGE Research Dataset](https://figshare.com/s/39054bdbd847e552dc71)
 
-> [!IMPORTANT]
-> During the double-blind review process, the link above provides anonymous access to the data. Upon acceptance, this will be replaced by a permanent DOI link.
 
 The dataset package includes:
 - **Codes**: Selected raw code for BigVul, PrimeVul and PreciseBugs.
